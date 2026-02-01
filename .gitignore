@@ -15,6 +15,9 @@ eggs/
 .eggs/
 lib/
 lib64/
+# Excepción: datos de contacto del proyecto Next.js
+!cosecha-web/lib/
+!cosecha-web/lib/**
 parts/
 sdist/
 var/

@@ -1,5 +1,5 @@
 import Navbar from '@/components/Navbar'
-import Hero from '@/components/Hero'
+import HeroWidget from '@/components/HeroWidget'
 import About from '@/components/About'
 import Services from '@/components/Services'
 import Portfolio from '@/components/Portfolio'
@@ -12,7 +12,7 @@ export default function Home() {
   return (
     <main className="min-h-screen">
       <Navbar />
-      <Hero />
+      <HeroWidget />
       <About />
       <Services />
       <Portfolio />
